@@ -1,0 +1,23 @@
+{
+  "_doc": "Reviewer decisions that override Íðorðabankinn for a term (termbank/autolookup.py). Keys are index keys (lower case, singular). 'is' puts a word first and marks it preferred; 'keep_english': true replaces the entries with the English term in quotation marks (the user's rule of 30 Oct 2026 for terms the bank has only in another sense). 'fields' limits a decision to conversations in those fields; leave it out to apply everywhere.",
+  "confounding factor": {
+    "is": "truflandi þáttur",
+    "fields": [
+      "mathematics",
+      "economics",
+      "social science",
+      "computing"
+    ],
+    "source": "user, rated item i006 (28 Oct 2026): the statistics word; the bank's only entry is Faraldsfræði's gruggandi þáttur, with truflandi þáttur as a synonym, and Muse took the headword under prompts v1, v2 and v3"
+  },
+  "online learning": {
+    "keep_english": true,
+    "fields": [
+      "computing",
+      "mathematics",
+      "economics",
+      "engineering"
+    ],
+    "source": "user, 30 Oct 2026: keep such terms in English in quotes. The bank's only entry is netnám (Menntunarfræði, e-learning); Muse wrote 'Bayeskt netnám' (v3) and 'nám á netinu' (v4) for Bayesian online learning"
+  }
+}

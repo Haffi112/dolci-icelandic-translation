@@ -1,0 +1,1338 @@
+{
+ "_doc": "The paper's numbers (main.tex as of 6 Dec 2026, after the rounding corrections), keyed as the reproduce/ scripts name them. 'paper' is the value as printed; check.py allows half a unit of its last digit unless 'tol' says otherwise. Keys starting with 'doc.' are not recomputed by a script; 'source' says where they come from.",
+ "selection.dolci_total": {
+  "paper": "2,152,112",
+  "where": "Table 1"
+ },
+ "selection.duplicate_first_prompt": {
+  "paper": "494,647",
+  "where": "Table 1, Sec. 3.1"
+ },
+ "selection.not_english": {
+  "paper": "111,409",
+  "where": "Table 1"
+ },
+ "selection.multilingual": {
+  "paper": "31,028",
+  "where": "Table 1"
+ },
+ "selection.extraction_tasks": {
+  "paper": "1,707",
+  "where": "Table 1, Sec. 3.1"
+ },
+ "selection.roles": {
+  "paper": "877",
+  "where": "Table 1"
+ },
+ "selection.identity": {
+  "paper": "8",
+  "where": "Table 1, Sec. 3.1"
+ },
+ "selection.translated": {
+  "paper": "1,512,436",
+  "where": "Table 1, Sec. 1, 3.1"
+ },
+ "selection.tool_use": {
+  "paper": "220,758",
+  "where": "Table 1, Sec. 3.1, 4.4"
+ },
+ "doc.selection.chars_billion": {
+  "paper": "3.24",
+  "where": "Sec. 1, 3.1",
+  "source": "docs/README.md and docs/RUN.md: inputs/manifest.json's 3,006,923,941 characters without tool use, plus the tool-use rows' characters (needs the Dolci source)"
+ },
+ "doc.termbank.records": {
+  "paper": "203,007",
+  "where": "Sec. 3.2",
+  "source": "the term bank index build (termbank/build_index.py in the dataset's code/dolci_code.tgz); the harvest itself is not redistributed"
+ },
+ "doc.termbank.collections": {
+  "paper": "82",
+  "where": "Sec. 3.2",
+  "source": "the term bank index build (termbank/build_index.py in the dataset's code/dolci_code.tgz); the harvest itself is not redistributed"
+ },
+ "doc.termbank.records_en_is": {
+  "paper": "168,868",
+  "where": "Sec. 3.2",
+  "source": "the term bank index build (termbank/build_index.py in the dataset's code/dolci_code.tgz); the harvest itself is not redistributed"
+ },
+ "doc.termbank.index_keys": {
+  "paper": "146,613",
+  "where": "Sec. 3.2",
+  "source": "the term bank index build (termbank/build_index.py in the dataset's code/dolci_code.tgz); the harvest itself is not redistributed"
+ },
+ "doc.termbank.collections_in_fields": {
+  "paper": "72",
+  "where": "Sec. 3.2",
+  "source": "the term bank index build (termbank/build_index.py in the dataset's code/dolci_code.tgz); the harvest itself is not redistributed"
+ },
+ "doc.method.field_check": {
+  "paper": "24 of 25",
+  "where": "Sec. 4.1",
+  "source": "docs/RUN.md: hand labels of the 25 tuning conversations (pilot/data/prompts_v2_subset.jsonl)"
+ },
+ "code.reviewer_decisions": {
+  "paper": "2",
+  "where": "Sec. 4.1"
+ },
+ "code.appendix_prompt_sha256": {
+  "paper": "cfa5eb197a67f6c913ba8fdc96c6bd55fefcbe4da323ca22bfd6317f01d9e112",
+  "where": "Appendix A (appendix_prompt.tex)"
+ },
+ "tooluse_check.ok": {
+  "paper": "75,688",
+  "where": "Sec. 4.4"
+ },
+ "tooluse_check.intact": {
+  "paper": "75,476",
+  "where": "Sec. 4.4"
+ },
+ "tooluse_check.problem": {
+  "paper": "212",
+  "where": "Sec. 4.4"
+ },
+ "pilot.prompts": {
+  "paper": "100",
+  "where": "Sec. 4.5"
+ },
+ "pilot.candidates": {
+  "paper": "220",
+  "where": "Sec. 4.5"
+ },
+ "pilot.translations_ok": {
+  "paper": "400",
+  "where": "Sec. 4.5"
+ },
+ "pilot.kimi.adopted_lookup_pct": {
+  "paper": "91",
+  "where": "Sec. 4.5"
+ },
+ "pilot.kimi.hit_terms": {
+  "paper": "1,675",
+  "where": "Sec. 4.5"
+ },
+ "pilot.muse.adopted_lookup_pct": {
+  "paper": "94",
+  "where": "Sec. 4.5"
+ },
+ "pilot.muse.hit_terms": {
+  "paper": "906",
+  "where": "Sec. 4.5"
+ },
+ "pilot.kimi.adopted_nolookup_pct": {
+  "paper": "56",
+  "where": "Sec. 4.5"
+ },
+ "pilot.muse.adopted_nolookup_pct": {
+  "paper": "62",
+  "where": "Sec. 4.5"
+ },
+ "pilot.rated_items": {
+  "paper": "6",
+  "where": "Sec. 4.5"
+ },
+ "pilot.rating.muse__lookup.overall": {
+  "paper": "4.3",
+  "where": "Sec. 4.5"
+ },
+ "pilot.rating.kimi__lookup.overall": {
+  "paper": "3.2",
+  "where": "Sec. 4.5"
+ },
+ "pilot.rating.muse__lookup.terms": {
+  "paper": "3.5",
+  "where": "Sec. 4.5"
+ },
+ "pilot.rating.muse__nolookup.terms": {
+  "paper": "3.7",
+  "where": "Sec. 4.5"
+ },
+ "pilot.muse_cost_share_of_kimi": {
+  "paper": "0.33",
+  "where": "Sec. 4.5",
+  "tol": 0.05,
+  "note": "the paper says 'a third'"
+ },
+ "pilot.auto_metrics.json.identical_to_published": {
+  "paper": true,
+  "where": "Sec. 4.5"
+ },
+ "pilot.rating_tally.json.identical_to_published": {
+  "paper": true,
+  "where": "Sec. 4.5"
+ },
+ "pilot.v4_mean_output_tokens": {
+  "paper": "1,226",
+  "where": "Sec. 5"
+ },
+ "node_hours.total": {
+  "paper": "1,235.8",
+  "where": "Sec. 5",
+  "tol": 1.0,
+  "note": "from logs/jobs.txt; the paper used Slurm's elapsed times, seconds longer per job"
+ },
+ "node_hours.main": {
+  "paper": "1,161.4",
+  "where": "Sec. 5",
+  "tol": 1.0,
+  "note": "as node_hours.total"
+ },
+ "node_hours.plain": {
+  "paper": "47.1",
+  "where": "Sec. 5",
+  "tol": 0.2
+ },
+ "node_hours.retry": {
+  "paper": "27.3",
+  "where": "Sec. 5",
+  "tol": 0.2
+ },
+ "node_hours.gpu_hours": {
+  "paper": "4,943",
+  "where": "Sec. 5",
+  "tol": 4
+ },
+ "doc.scale.rows_per_hour": {
+  "paper": "5,330 to 5,380",
+  "where": "Sec. 5",
+  "source": "docs/RESULTS.md and docs/RUN.md, from the runners' logs in logs/"
+ },
+ "doc.scale.output_tokens_per_s": {
+  "paper": "1,860",
+  "where": "Sec. 5",
+  "source": "the project's working notes, not in the dataset's docs/ (an 11 Nov snapshot); from the vLLM metrics in logs/"
+ },
+ "doc.scale.waiting_requests": {
+  "paper": "140",
+  "where": "Sec. 5",
+  "source": "the project's working notes, not in the dataset's docs/ (an 11 Nov snapshot); from the vLLM metrics in logs/"
+ },
+ "doc.scale.other_dataset_node_hours": {
+  "paper": "16",
+  "where": "Sec. 5",
+  "source": "docs/RUN.md: chain a shared its server with the Wikipedia QA run for 18 h"
+ },
+ "status.all.ok": {
+  "paper": "1,510,036",
+  "where": "Abstract, Sec. 1, 6, Table 5"
+ },
+ "status.all.ok_pct": {
+  "paper": "99.84",
+  "where": "Abstract, Sec. 1, 6"
+ },
+ "status.all.skip": {
+  "paper": "317",
+  "where": "Sec. 6, Table 5"
+ },
+ "status.all.refused": {
+  "paper": "190",
+  "where": "Sec. 6, Table 5"
+ },
+ "status.all.failed": {
+  "paper": "1,849",
+  "where": "Sec. 6, Table 5"
+ },
+ "status.all.failed_pct": {
+  "paper": "0.12",
+  "where": "Sec. 6"
+ },
+ "status.all.flag": {
+  "paper": "44",
+  "where": "Sec. 6, Table 5, App. B"
+ },
+ "failed.too_long": {
+  "paper": "848",
+  "where": "Sec. 6"
+ },
+ "failed.wrong_turns": {
+  "paper": "1,001",
+  "where": "Sec. 6"
+ },
+ "failed.wrong_turns_not_reached": {
+  "paper": "911",
+  "where": "Sec. 6"
+ },
+ "status.missing_or_flagged": {
+  "paper": "2,400",
+  "where": "Limitations"
+ },
+ "doc.refused_checked": {
+  "paper": "23",
+  "where": "Sec. 6",
+  "source": "the project's working notes, not in the dataset's docs/ (an 11 Nov snapshot) (rows the server rejected, read by hand)"
+ },
+ "status.Chat.ok": {
+  "paper": "248,094",
+  "where": "Table 5"
+ },
+ "status.Chat.flag": {
+  "paper": "8",
+  "where": "Table 5"
+ },
+ "status.Chat.skip": {
+  "paper": "194",
+  "where": "Table 5"
+ },
+ "status.Chat.refused": {
+  "paper": "189",
+  "where": "Table 5"
+ },
+ "status.Chat.failed": {
+  "paper": "1,592",
+  "where": "Table 5"
+ },
+ "status.Coding.ok": {
+  "paper": "328,311",
+  "where": "Table 5"
+ },
+ "status.Coding.flag": {
+  "paper": "21",
+  "where": "Table 5"
+ },
+ "status.Coding.skip": {
+  "paper": "0",
+  "where": "Table 5"
+ },
+ "status.Coding.refused": {
+  "paper": "0",
+  "where": "Table 5"
+ },
+ "status.Coding.failed": {
+  "paper": "22",
+  "where": "Table 5"
+ },
+ "status.Math.ok": {
+  "paper": "256,177",
+  "where": "Table 5"
+ },
+ "status.Math.flag": {
+  "paper": "3",
+  "where": "Table 5"
+ },
+ "status.Math.skip": {
+  "paper": "0",
+  "where": "Table 5"
+ },
+ "status.Math.refused": {
+  "paper": "0",
+  "where": "Table 5"
+ },
+ "status.Math.failed": {
+  "paper": "15",
+  "where": "Table 5"
+ },
+ "status.Other.ok": {
+  "paper": "124,906",
+  "where": "Table 5"
+ },
+ "status.Other.flag": {
+  "paper": "4",
+  "where": "Table 5"
+ },
+ "status.Other.skip": {
+  "paper": "56",
+  "where": "Table 5"
+ },
+ "status.Other.refused": {
+  "paper": "0",
+  "where": "Table 5"
+ },
+ "status.Other.failed": {
+  "paper": "52",
+  "where": "Table 5"
+ },
+ "status.Precise IF.ok": {
+  "paper": "126,165",
+  "where": "Table 5"
+ },
+ "status.Precise IF.flag": {
+  "paper": "4",
+  "where": "Table 5"
+ },
+ "status.Precise IF.skip": {
+  "paper": "67",
+  "where": "Table 5"
+ },
+ "status.Precise IF.refused": {
+  "paper": "1",
+  "where": "Table 5"
+ },
+ "status.Precise IF.failed": {
+  "paper": "127",
+  "where": "Table 5"
+ },
+ "status.Reasoning.ok": {
+  "paper": "115,679",
+  "where": "Table 5"
+ },
+ "status.Reasoning.flag": {
+  "paper": "0",
+  "where": "Table 5"
+ },
+ "status.Reasoning.skip": {
+  "paper": "0",
+  "where": "Table 5"
+ },
+ "status.Reasoning.refused": {
+  "paper": "0",
+  "where": "Table 5"
+ },
+ "status.Reasoning.failed": {
+  "paper": "1",
+  "where": "Table 5"
+ },
+ "status.Safety.ok": {
+  "paper": "80,949",
+  "where": "Table 5"
+ },
+ "status.Safety.flag": {
+  "paper": "0",
+  "where": "Table 5"
+ },
+ "status.Safety.skip": {
+  "paper": "0",
+  "where": "Table 5"
+ },
+ "status.Safety.refused": {
+  "paper": "0",
+  "where": "Table 5"
+ },
+ "status.Safety.failed": {
+  "paper": "4",
+  "where": "Table 5"
+ },
+ "status.Science.ok": {
+  "paper": "9,035",
+  "where": "Table 5"
+ },
+ "status.Science.flag": {
+  "paper": "0",
+  "where": "Table 5"
+ },
+ "status.Science.skip": {
+  "paper": "0",
+  "where": "Table 5"
+ },
+ "status.Science.refused": {
+  "paper": "0",
+  "where": "Table 5"
+ },
+ "status.Science.failed": {
+  "paper": "2",
+  "where": "Table 5"
+ },
+ "status.Tool Use.ok": {
+  "paper": "220,720",
+  "where": "Table 5"
+ },
+ "status.Tool Use.flag": {
+  "paper": "4",
+  "where": "Table 5"
+ },
+ "status.Tool Use.skip": {
+  "paper": "0",
+  "where": "Table 5"
+ },
+ "status.Tool Use.refused": {
+  "paper": "0",
+  "where": "Table 5"
+ },
+ "status.Tool Use.failed": {
+  "paper": "34",
+  "where": "Table 5"
+ },
+ "plain.ok": {
+  "paper": "99,734",
+  "where": "Sec. 1, 6"
+ },
+ "size.no_tooluse.rows": {
+  "paper": "1,289,316",
+  "where": "Sec. 6, Size"
+ },
+ "size.no_tooluse.chars_billion": {
+  "paper": "2.90",
+  "where": "Sec. 6, Size"
+ },
+ "size.no_tooluse.words_million": {
+  "paper": "445",
+  "where": "Sec. 6, Size"
+ },
+ "size.one_prompt_one_answer": {
+  "paper": "1,287,330",
+  "where": "Sec. 6, Size"
+ },
+ "size.one_prompt_one_answer_pct": {
+  "paper": "85.3",
+  "where": "Sec. 6, Size"
+ },
+ "size.tooluse.rows": {
+  "paper": "220,720",
+  "where": "Sec. 6, Size"
+ },
+ "size.tooluse.turns_per_row": {
+  "paper": "11.3",
+  "where": "Sec. 6, Size"
+ },
+ "size.glossary_terms_per_row": {
+  "paper": "32.4",
+  "where": "Sec. 6, Size"
+ },
+ "size.glossary_chars_per_row": {
+  "paper": "4,387",
+  "where": "Sec. 6, Size"
+ },
+ "size.rows_without_glossary_pct": {
+  "paper": "5.2",
+  "where": "Sec. 6, Size"
+ },
+ "size.top_field.computing_pct": {
+  "paper": "34",
+  "where": "Sec. 6, Size"
+ },
+ "size.top_field.mathematics_pct": {
+  "paper": "18",
+  "where": "Sec. 6, Size"
+ },
+ "size.top_field.engineering_pct": {
+  "paper": "15",
+  "where": "Sec. 6, Size"
+ },
+ "size.top_field.economics_pct": {
+  "paper": "11",
+  "where": "Sec. 6, Size"
+ },
+ "size.rows_with_bracket_pct": {
+  "paper": "11.3",
+  "where": "Sec. 6, Size"
+ },
+ "size.brackets_per_row": {
+  "paper": "0.22",
+  "where": "Sec. 6, Size, Sec. 7.1"
+ },
+ "size.repair_rows_pct": {
+  "paper": "6.0",
+  "where": "Sec. 6, Size"
+ },
+ "pair.rows": {
+  "paper": "94,573",
+  "where": "Sec. 7.1"
+ },
+ "pair.specific.terms": {
+  "paper": "836,426",
+  "where": "Sec. 1, 7.1"
+ },
+ "pair.specific.glossary_pct": {
+  "paper": "69.9",
+  "where": "Abstract (70), Sec. 1, 7.1"
+ },
+ "pair.specific.plain_pct": {
+  "paper": "50.8",
+  "where": "Abstract (51), Sec. 1, 7.1"
+ },
+ "pair.specific.glossary_only": {
+  "paper": "174,131",
+  "where": "Sec. 7.1"
+ },
+ "pair.specific.plain_only": {
+  "paper": "14,882",
+  "where": "Sec. 7.1"
+ },
+ "pair.general.glossary_pct": {
+  "paper": "64.2",
+  "where": "Sec. 7.1"
+ },
+ "pair.general.plain_pct": {
+  "paper": "54.5",
+  "where": "Sec. 7.1"
+ },
+ "pair.by_domain.Coding.glossary_pct": {
+  "paper": "72.9",
+  "where": "Sec. 7.1"
+ },
+ "pair.by_domain.Coding.plain_pct": {
+  "paper": "42.7",
+  "where": "Sec. 7.1"
+ },
+ "pair.by_domain.Other.gap_points": {
+  "paper": "13",
+  "where": "Sec. 7.1"
+ },
+ "pair.by_domain.Chat.gap_points": {
+  "paper": "15",
+  "where": "Sec. 7.1"
+ },
+ "stored.specific.terms_million": {
+  "paper": "12.9",
+  "where": "Sec. 7.1"
+ },
+ "stored.specific.bank_pct": {
+  "paper": "69.6",
+  "where": "Sec. 7.1"
+ },
+ "stored.specific.own_pct": {
+  "paper": "29.2",
+  "where": "Sec. 7.1"
+ },
+ "stored.specific.english_pct": {
+  "paper": "1.1",
+  "where": "Sec. 7.1"
+ },
+ "stored.specific.bracket_pct": {
+  "paper": "0.1",
+  "where": "Sec. 7.1"
+ },
+ "pair.chars_more_pct": {
+  "paper": "0.1",
+  "where": "Sec. 7.1"
+ },
+ "pair.brackets_per_row.glossary": {
+  "paper": "0.22",
+  "where": "Sec. 7.1"
+ },
+ "pair.brackets_per_row.plain": {
+  "paper": "0.003",
+  "where": "Sec. 7.1"
+ },
+ "term.standard input.glossary_pct": {
+  "paper": "99",
+  "where": "Table 4"
+ },
+ "term.standard input.plain_pct": {
+  "paper": "0",
+  "where": "Table 4"
+ },
+ "term.standard output.glossary_pct": {
+  "paper": "100",
+  "where": "Table 4"
+ },
+ "term.standard output.plain_pct": {
+  "paper": "0",
+  "where": "Table 4"
+ },
+ "term.integrating factor.glossary_pct": {
+  "paper": "100",
+  "where": "Table 4"
+ },
+ "term.integrating factor.plain_pct": {
+  "paper": "0",
+  "where": "Table 4"
+ },
+ "term.scalability.glossary_pct": {
+  "paper": "98",
+  "where": "Table 4"
+ },
+ "term.scalability.plain_pct": {
+  "paper": "2",
+  "where": "Table 4"
+ },
+ "term.time complexity.glossary_pct": {
+  "paper": "99",
+  "where": "Table 4"
+ },
+ "term.time complexity.plain_pct": {
+  "paper": "27",
+  "where": "Table 4"
+ },
+ "term.binary search.glossary_pct": {
+  "paper": "69",
+  "where": "Table 4"
+ },
+ "term.binary search.plain_pct": {
+  "paper": "0",
+  "where": "Table 4"
+ },
+ "term.linked list.glossary_pct": {
+  "paper": "99",
+  "where": "Table 4"
+ },
+ "term.linked list.plain_pct": {
+  "paper": "0",
+  "where": "Table 4"
+ },
+ "term.floating point number.glossary_pct": {
+  "paper": "89",
+  "where": "Table 4"
+ },
+ "term.floating point number.plain_pct": {
+  "paper": "0",
+  "where": "Table 4"
+ },
+ "term.decimal places.glossary_pct": {
+  "paper": "85",
+  "where": "Table 4"
+ },
+ "term.decimal places.plain_pct": {
+  "paper": "0",
+  "where": "Table 4"
+ },
+ "term.machine learning.glossary_pct": {
+  "paper": "93",
+  "where": "Table 4"
+ },
+ "term.machine learning.plain_pct": {
+  "paper": "22",
+  "where": "Table 4"
+ },
+ "term.binary tree.glossary_pct": {
+  "paper": "99",
+  "where": "Table 4"
+ },
+ "term.binary tree.plain_pct": {
+  "paper": "0",
+  "where": "Table 4"
+ },
+ "term.step by step.glossary_pct": {
+  "paper": "100",
+  "where": "Table 4"
+ },
+ "term.step by step.plain_pct": {
+  "paper": "100",
+  "where": "Table 4"
+ },
+ "term.standard deviation.glossary_pct": {
+  "paper": "100",
+  "where": "Table 4"
+ },
+ "term.standard deviation.plain_pct": {
+  "paper": "100",
+  "where": "Table 4"
+ },
+ "term.table4.n_min": {
+  "paper": "150",
+  "where": "Table 4 caption"
+ },
+ "term.table4.n_max": {
+  "paper": "10,024",
+  "where": "Table 4 caption"
+ },
+ "term.social media.glossary_pct": {
+  "paper": "6",
+  "where": "Sec. 7.1"
+ },
+ "term.social media.plain_pct": {
+  "paper": "3",
+  "where": "Sec. 7.1"
+ },
+ "term.n30.plain_more_examples_in_top12": {
+  "paper": true,
+  "where": "Sec. 7.1 (yawn, trout, hips)"
+ },
+ "term.n30.count": {
+  "paper": "6,300",
+  "where": "Sec. 9"
+ },
+ "term.n30.plain_under_10pct": {
+  "paper": "1,465",
+  "where": "Sec. 9"
+ },
+ "cost.both_ok": {
+  "paper": "99,506",
+  "where": "Sec. 7.2"
+ },
+ "cost.prompt_glossary": {
+  "paper": "4,738",
+  "where": "Sec. 7.2"
+ },
+ "cost.prompt_plain": {
+  "paper": "1,938",
+  "where": "Sec. 7.2"
+ },
+ "cost.prompt_ratio": {
+  "paper": "2.4",
+  "where": "Abstract, Sec. 7.2, 9"
+ },
+ "cost.visible_glossary": {
+  "paper": "905",
+  "where": "Sec. 7.2"
+ },
+ "cost.visible_plain": {
+  "paper": "899",
+  "where": "Sec. 7.2"
+ },
+ "cost.reasoning_glossary": {
+  "paper": "330",
+  "where": "Sec. 7.2"
+ },
+ "cost.reasoning_plain": {
+  "paper": "466",
+  "where": "Sec. 7.2"
+ },
+ "cost.plain_reasons_more_pct": {
+  "paper": "41",
+  "where": "Sec. 7.2"
+ },
+ "cost.glossary_reasons_less_pct": {
+  "paper": "29",
+  "where": "Abstract"
+ },
+ "cost.failed_plain_pct": {
+  "paper": "0.31",
+  "where": "Sec. 7.2"
+ },
+ "cost.failed_glossary_pct": {
+  "paper": "0.18",
+  "where": "Sec. 7.2"
+ },
+ "doc.cost.plain_rows_per_hour": {
+  "paper": "8,631",
+  "where": "Sec. 7.2",
+  "source": "docs/RUN.md, 7 Nov 07:32: 100,000 rows in 41,711 s of translation"
+ },
+ "judge.pilot.summary_identical_to_published": {
+  "paper": true,
+  "where": "App. C"
+ },
+ "judge.j1_j3.compare_identical_to_published": {
+  "paper": true,
+  "where": "App. C"
+ },
+ "judge.mqm.summary_identical_to_published": {
+  "paper": true,
+  "where": "Table 3"
+ },
+ "judge.pilot.haiku-high.pairs": {
+  "paper": "98",
+  "where": "Table 6 caption (96 to 98)",
+  "tol": 0
+ },
+ "judge.pilot.sonnet-low.pairs": {
+  "paper": "96",
+  "where": "Table 6 caption (96 to 98)"
+ },
+ "judge.pilot.haiku-low.same_pct": {
+  "paper": "48",
+  "where": "Table 6"
+ },
+ "judge.pilot.haiku-low.score": {
+  "paper": "0.42",
+  "where": "Table 6"
+ },
+ "judge.pilot.haiku-low.ci_low": {
+  "paper": "0.36",
+  "where": "Table 6"
+ },
+ "judge.pilot.haiku-low.ci_high": {
+  "paper": "0.49",
+  "where": "Table 6"
+ },
+ "judge.pilot.haiku-low.kappa": {
+  "paper": "0.15",
+  "where": "Table 6"
+ },
+ "judge.pilot.haiku-low.usd_per_pair": {
+  "paper": "0.0005",
+  "where": "Table 6"
+ },
+ "judge.pilot.haiku-high.same_pct": {
+  "paper": "81",
+  "where": "Table 6"
+ },
+ "judge.pilot.haiku-high.score": {
+  "paper": "0.26",
+  "where": "Table 6"
+ },
+ "judge.pilot.haiku-high.ci_low": {
+  "paper": "0.18",
+  "where": "Table 6"
+ },
+ "judge.pilot.haiku-high.ci_high": {
+  "paper": "0.33",
+  "where": "Table 6"
+ },
+ "judge.pilot.haiku-high.kappa": {
+  "paper": "0.38",
+  "where": "Table 6"
+ },
+ "judge.pilot.haiku-high.usd_per_pair": {
+  "paper": "0.0010",
+  "where": "Table 6"
+ },
+ "judge.pilot.sonnet-low.same_pct": {
+  "paper": "76",
+  "where": "Table 6"
+ },
+ "judge.pilot.sonnet-low.score": {
+  "paper": "0.32",
+  "where": "Table 6"
+ },
+ "judge.pilot.sonnet-low.ci_low": {
+  "paper": "0.24",
+  "where": "Table 6"
+ },
+ "judge.pilot.sonnet-low.ci_high": {
+  "paper": "0.40",
+  "where": "Table 6"
+ },
+ "judge.pilot.sonnet-low.kappa": {
+  "paper": "0.46",
+  "where": "Table 6"
+ },
+ "judge.pilot.sonnet-low.usd_per_pair": {
+  "paper": "0.0095",
+  "where": "Table 6"
+ },
+ "judge.pilot.opus-low.same_pct": {
+  "paper": "76",
+  "where": "Table 6"
+ },
+ "judge.pilot.opus-low.score": {
+  "paper": "0.41",
+  "where": "Table 6"
+ },
+ "judge.pilot.opus-low.ci_low": {
+  "paper": "0.32",
+  "where": "Table 6"
+ },
+ "judge.pilot.opus-low.ci_high": {
+  "paper": "0.50",
+  "where": "Table 6"
+ },
+ "judge.pilot.opus-low.kappa": {
+  "paper": "0.54",
+  "where": "Table 6"
+ },
+ "judge.pilot.opus-low.usd_per_pair": {
+  "paper": "0.018",
+  "where": "Table 6"
+ },
+ "judge.pilot.fable-low.same_pct": {
+  "paper": "84",
+  "where": "Table 6"
+ },
+ "judge.pilot.fable-low.score": {
+  "paper": "0.34",
+  "where": "Table 6"
+ },
+ "judge.pilot.fable-low.ci_low": {
+  "paper": "0.25",
+  "where": "Table 6"
+ },
+ "judge.pilot.fable-low.ci_high": {
+  "paper": "0.42",
+  "where": "Table 6"
+ },
+ "judge.pilot.fable-low.kappa": {
+  "paper": "0.47",
+  "where": "Table 6"
+ },
+ "judge.pilot.fable-low.usd_per_pair": {
+  "paper": "0.037",
+  "where": "Table 6"
+ },
+ "judge.pilot.haiku-low.second_position_pct": {
+  "paper": "72",
+  "where": "App. C"
+ },
+ "judge.pilot.strong_kappa_min": {
+  "paper": "0.31",
+  "where": "App. C"
+ },
+ "judge.pilot.strong_kappa_max": {
+  "paper": "0.48",
+  "where": "App. C"
+ },
+ "judge.pilot.mean_prompt_tokens": {
+  "paper": "3,788",
+  "where": "Table 6 source comment"
+ },
+ "judge.pool.over_6000_chars_pct": {
+  "paper": "3.4",
+  "where": "App. C"
+ },
+ "judge.pool.real_pairs": {
+  "paper": "1,200",
+  "where": "App. C"
+ },
+ "judge.j1_j3.pairs": {
+  "paper": "96",
+  "where": "Sec. 8, App. C"
+ },
+ "judge.j1_j3.overall.blind": {
+  "paper": "0.40",
+  "where": "Sec. 8, App. C"
+ },
+ "judge.j1_j3.overall.with_entries": {
+  "paper": "0.56",
+  "where": "Sec. 8, App. C"
+ },
+ "judge.j1_j3.terminology.blind": {
+  "paper": "0.39",
+  "where": "App. C"
+ },
+ "judge.j1_j3.terminology.with_entries": {
+  "paper": "0.65",
+  "where": "App. C"
+ },
+ "judge.j1_j3.overall.change_ci_low": {
+  "paper": "0.07",
+  "where": "App. C"
+ },
+ "judge.j1_j3.overall.change_ci_high": {
+  "paper": "0.22",
+  "where": "App. C"
+ },
+ "judge.j1_j3.terminology.change_ci_low": {
+  "paper": "0.17",
+  "where": "App. C"
+ },
+ "judge.j1_j3.terminology.change_ci_high": {
+  "paper": "0.36",
+  "where": "App. C"
+ },
+ "doc.judge.quotes_glossary_pct": {
+  "paper": "8.4",
+  "where": "App. C",
+  "source": "the project's working notes, not in the dataset's docs/ (an 11 Nov snapshot) (RESULTS.md, LLM-judge pilot, 5 Dec): 101 of 1,200 pool pairs, by an ad hoc count whose code was not kept"
+ },
+ "doc.judge.quotes_plain_pct": {
+  "paper": "2.8",
+  "where": "App. C",
+  "source": "as judge.quotes_glossary_pct"
+ },
+ "doc.judge.ilag_pairs": {
+  "paper": "251",
+  "where": "App. C",
+  "source": "the project's working notes, not in the dataset's docs/ (an 11 Nov snapshot) (RESULTS.md, 5 Dec): pairs where the glossary arm writes ílag/frálag and the plain arm inntak/úttak; ad hoc count, code not kept"
+ },
+ "doc.judge.haiku_reason_plain_vs_glossary": {
+  "paper": "324 against 58",
+  "where": "App. C",
+  "source": "the project's working notes, not in the dataset's docs/ (an 11 Nov snapshot) (RESULTS.md, 5 Dec): Haiku (high) calls whose reason names these words; ad hoc count, code not kept"
+ },
+ "judge.mqm.score.glossary": {
+  "paper": "80.5",
+  "where": "Table 3"
+ },
+ "judge.mqm.score.plain": {
+  "paper": "80.3",
+  "where": "Table 3"
+ },
+ "judge.mqm.score.diff": {
+  "paper": "0.2",
+  "where": "Table 3"
+ },
+ "judge.mqm.score.diff_ci_low": {
+  "paper": "-0.7",
+  "where": "Table 3"
+ },
+ "judge.mqm.score.diff_ci_high": {
+  "paper": "1.2",
+  "where": "Table 3"
+ },
+ "judge.mqm.weighted_errors.glossary": {
+  "paper": "7.01",
+  "where": "Table 3"
+ },
+ "judge.mqm.weighted_errors.plain": {
+  "paper": "7.06",
+  "where": "Table 3"
+ },
+ "judge.mqm.weighted_errors.diff": {
+  "paper": "-0.05",
+  "where": "Table 3"
+ },
+ "judge.mqm.weighted_errors.diff_ci_low": {
+  "paper": "-0.63",
+  "where": "Table 3"
+ },
+ "judge.mqm.weighted_errors.diff_ci_high": {
+  "paper": "0.51",
+  "where": "Table 3"
+ },
+ "judge.mqm.major_or_critical.glossary": {
+  "paper": "35.2",
+  "where": "Table 3"
+ },
+ "judge.mqm.major_or_critical.plain": {
+  "paper": "33.7",
+  "where": "Table 3"
+ },
+ "judge.mqm.major_or_critical.diff": {
+  "paper": "1.5",
+  "where": "Table 3"
+ },
+ "judge.mqm.major_or_critical.diff_ci_low": {
+  "paper": "-2.5",
+  "where": "Table 3"
+ },
+ "judge.mqm.major_or_critical.diff_ci_high": {
+  "paper": "5.8",
+  "where": "Table 3"
+ },
+ "judge.mqm.non_standard.glossary": {
+  "paper": "0.11",
+  "where": "Table 3"
+ },
+ "judge.mqm.non_standard.plain": {
+  "paper": "1.07",
+  "where": "Table 3"
+ },
+ "judge.mqm.non_standard.diff": {
+  "paper": "-0.96",
+  "where": "Table 3"
+ },
+ "judge.mqm.non_standard.diff_ci_low": {
+  "paper": "-1.05",
+  "where": "Table 3"
+ },
+ "judge.mqm.non_standard.diff_ci_high": {
+  "paper": "-0.88",
+  "where": "Table 3"
+ },
+ "judge.mqm.wrong_sense.glossary": {
+  "paper": "0.44",
+  "where": "Table 3"
+ },
+ "judge.mqm.wrong_sense.plain": {
+  "paper": "0.05",
+  "where": "Table 3"
+ },
+ "judge.mqm.wrong_sense.diff": {
+  "paper": "0.39",
+  "where": "Table 3"
+ },
+ "judge.mqm.wrong_sense.diff_ci_low": {
+  "paper": "0.33",
+  "where": "Table 3"
+ },
+ "judge.mqm.wrong_sense.diff_ci_high": {
+  "paper": "0.45",
+  "where": "Table 3"
+ },
+ "judge.mqm.unnatural.glossary": {
+  "paper": "1.58",
+  "where": "Table 3"
+ },
+ "judge.mqm.unnatural.plain": {
+  "paper": "1.17",
+  "where": "Table 3"
+ },
+ "judge.mqm.unnatural.diff": {
+  "paper": "0.41",
+  "where": "Table 3"
+ },
+ "judge.mqm.unnatural.diff_ci_low": {
+  "paper": "0.33",
+  "where": "Table 3"
+ },
+ "judge.mqm.unnatural.diff_ci_high": {
+  "paper": "0.49",
+  "where": "Table 3"
+ },
+ "judge.mqm.untranslated.glossary": {
+  "paper": "0.14",
+  "where": "Table 3"
+ },
+ "judge.mqm.untranslated.plain": {
+  "paper": "0.23",
+  "where": "Table 3"
+ },
+ "judge.mqm.untranslated.diff": {
+  "paper": "-0.09",
+  "where": "Table 3"
+ },
+ "judge.mqm.untranslated.diff_ci_low": {
+  "paper": "-0.15",
+  "where": "Table 3"
+ },
+ "judge.mqm.untranslated.diff_ci_high": {
+  "paper": "-0.04",
+  "where": "Table 3"
+ },
+ "judge.mqm.pref.overall": {
+  "paper": "0.52",
+  "where": "Table 3, Sec. 8"
+ },
+ "judge.mqm.pref.overall.ci_low": {
+  "paper": "0.49",
+  "where": "Table 3, Sec. 8"
+ },
+ "judge.mqm.pref.overall.ci_high": {
+  "paper": "0.55",
+  "where": "Table 3, Sec. 8"
+ },
+ "judge.mqm.pref.terminology": {
+  "paper": "0.68",
+  "where": "Table 3"
+ },
+ "judge.mqm.pref.terminology.ci_low": {
+  "paper": "0.65",
+  "where": "Table 3"
+ },
+ "judge.mqm.pref.terminology.ci_high": {
+  "paper": "0.70",
+  "where": "Table 3"
+ },
+ "judge.mqm.pref.accuracy": {
+  "paper": "0.47",
+  "where": "App. C"
+ },
+ "judge.mqm.pref.accuracy.ci_low": {
+  "paper": "0.45",
+  "where": "App. C"
+ },
+ "judge.mqm.pref.accuracy.ci_high": {
+  "paper": "0.50",
+  "where": "App. C"
+ },
+ "judge.mqm.pref.fluency": {
+  "paper": "0.44",
+  "where": "App. C"
+ },
+ "judge.mqm.pref.fluency.ci_low": {
+  "paper": "0.41",
+  "where": "App. C"
+ },
+ "judge.mqm.pref.fluency.ci_high": {
+  "paper": "0.47",
+  "where": "App. C"
+ },
+ "judge.mqm.pref.overall.Science": {
+  "paper": "0.75",
+  "where": "Sec. 8"
+ },
+ "judge.mqm.pref.overall.Coding": {
+  "paper": "0.60",
+  "where": "Sec. 8"
+ },
+ "judge.mqm.pref.overall.Reasoning": {
+  "paper": "0.60",
+  "where": "Sec. 8"
+ },
+ "judge.mqm.pref.overall.Math": {
+  "paper": "0.56",
+  "where": "Sec. 8"
+ },
+ "judge.mqm.pref.overall.Chat": {
+  "paper": "0.41",
+  "where": "Sec. 8"
+ },
+ "judge.mqm.pref.overall.Safety": {
+  "paper": "0.27",
+  "where": "Sec. 8"
+ },
+ "judge.mqm.pairs": {
+  "paper": "1,015",
+  "where": "Sec. 8, Table 3"
+ },
+ "judge.mqm.eligible.Science": {
+  "paper": "459",
+  "where": "Sec. 8"
+ },
+ "judge.mqm.non_standard.fewer_pct": {
+  "paper": "90",
+  "where": "Abstract, Sec. 8"
+ },
+ "judge.mqm.any_wrong_sense.glossary": {
+  "paper": "25.7",
+  "where": "Abstract (a quarter), Sec. 8"
+ },
+ "judge.mqm.any_wrong_sense.plain": {
+  "paper": "5.0",
+  "where": "Abstract, Sec. 8"
+ },
+ "judge.mqm.major_or_critical_not_terminology.glossary": {
+  "paper": "28",
+  "where": "Sec. 1"
+ },
+ "judge.mqm.major_or_critical_not_terminology.plain": {
+  "paper": "28",
+  "where": "Sec. 1"
+ },
+ "judge.mqm.grammar.glossary": {
+  "paper": "0.99",
+  "where": "App. C"
+ },
+ "judge.mqm.grammar.plain": {
+  "paper": "0.87",
+  "where": "App. C"
+ },
+ "judge.mqm.spelling.glossary": {
+  "paper": "0.35",
+  "where": "App. C"
+ },
+ "judge.mqm.spelling.plain": {
+  "paper": "0.48",
+  "where": "App. C"
+ },
+ "judge.mqm.real_spans": {
+  "paper": "18,575",
+  "where": "App. C"
+ },
+ "judge.mqm.real_spans_verbatim_pct": {
+  "paper": "99.6",
+  "where": "App. C"
+ },
+ "judge.mqm.sampled_pairs": {
+  "paper": "1,040",
+  "where": "App. C"
+ },
+ "judge.mqm.screened_out": {
+  "paper": "1",
+  "where": "App. C"
+ },
+ "judge.mqm.real_calls_no_answer": {
+  "paper": "43",
+  "where": "App. C"
+ },
+ "judge.mqm.real_calls": {
+  "paper": "2,078",
+  "where": "App. C"
+ },
+ "judge.mqm.r_score": {
+  "paper": "0.83",
+  "where": "App. C"
+ },
+ "judge.mqm.r_errors": {
+  "paper": "0.89",
+  "where": "App. C"
+ },
+ "judge.mqm.first_position_pct": {
+  "paper": "58",
+  "where": "App. C"
+ },
+ "prompt_text.cases": {
+  "paper": "50",
+  "where": "App. B"
+ },
+ "prompt_text.repair_message": {
+  "paper": "31",
+  "where": "App. B"
+ },
+ "prompt_text.glossary": {
+  "paper": "19",
+  "where": "App. B"
+ },
+ "retry.prompt_text_fixed": {
+  "paper": "6",
+  "where": "App. B"
+ },
+ "plain.end_marker_cut": {
+  "paper": "17,677",
+  "where": "App. B"
+ },
+ "plain.end_marker_cut_pct": {
+  "paper": "17.7",
+  "where": "App. B"
+ },
+ "retry.rows": {
+  "paper": "2,314",
+  "where": "App. B"
+ },
+ "retry.reached": {
+  "paper": "1,359",
+  "where": "App. B"
+ },
+ "retry.timeouts_now_ok": {
+  "paper": "814",
+  "where": "App. B"
+ },
+ "retry.timeouts_that_fit": {
+  "paper": "829",
+  "where": "App. B"
+ },
+ "retry.tokens_over_estimate": {
+  "paper": "1.48",
+  "where": "App. B"
+ }
+}

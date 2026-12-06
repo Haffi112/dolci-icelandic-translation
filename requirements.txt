@@ -1,0 +1,2 @@
+# reproduce/download.py; everything else uses the standard library
+huggingface_hub>=0.24
