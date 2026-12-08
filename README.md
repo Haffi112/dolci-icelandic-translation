@@ -5,15 +5,15 @@ in a Term Bank: 1.5 Million Icelandic Conversations* from the released dataset, 
 It does not contain the translation system; see "How the translations were made" below.
 
 - **Dataset:** <https://huggingface.co/datasets/hafsteinn/dolci-instruct-is-muse>
-- **Paper:** link to follow.
+- **Paper:** <https://arxiv.org/abs/2612.09840> (arXiv:2612.09840; how to cite it is at the end)
 
 ## Quick start
 
 Python 3.10 or later. The analysis uses only the standard library; `huggingface_hub` downloads the data.
+The dataset is public, so no Hugging Face login is needed.
 
 ```bash
 pip install -r requirements.txt
-huggingface-cli login            # or set HF_TOKEN, while the dataset is private or gated
 bash reproduce/all.sh            # downloads about 110 MB into data/, recomputes, compares with the paper
 ```
 
@@ -123,3 +123,19 @@ This work was carried out in the TrustLLM project, funded by the European Union'
 research and innovation programme under grant agreement No. 101135671. We acknowledge the EuroHPC
 Joint Undertaking for awarding the TrustLLM project access to MareNostrum 5, hosted by the
 Barcelona Supercomputing Center.
+
+## Citation
+
+If you use the dataset or this code, please cite the paper:
+
+```bibtex
+@misc{einarsson2026groundingtranslationinstructiondata,
+  title={Grounding the Translation of Instruction Data in a Term Bank: 1.5 Million Icelandic Conversations},
+  author={Hafsteinn Einarsson},
+  year={2026},
+  eprint={2612.09840},
+  archivePrefix={arXiv},
+  primaryClass={cs.CL},
+  url={https://arxiv.org/abs/2612.09840},
+}
+```

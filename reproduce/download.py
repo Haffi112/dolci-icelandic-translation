@@ -9,8 +9,7 @@ Small files: stats.json, SHA256SUMS, checks/, logs/, docs/, inputs/, paper_stats
 The package: auto/part-*.jsonl.gz (the main run, 128 parts) and plain/part-*.jsonl.gz (the plain arm,
 20 parts), not the superseded/ folders.
 
-While the dataset is private or gated, log in first (`huggingface-cli login`) or set HF_TOKEN.
---revision pins a tag or commit of the dataset.
+The dataset is public, so no login is needed. --revision pins a tag or commit of the dataset.
 """
 import argparse
 from pathlib import Path
