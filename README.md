@@ -1,16 +1,28 @@
-# Dolci-Instruct-SFT in Icelandic, grounded in a term bank: reproduction
+# Dolci-Instruct-SFT in Icelandic, grounded in a term bank: analysis code
 
-This repository recomputes the numbers in the paper *Grounding the Translation of Instruction Data
-in a Term Bank: 1.5 Million Icelandic Conversations* from the released dataset, on one machine.
-It does not contain the translation system; see "How the translations were made" below.
+This repository holds the code that computed the numbers in the paper *Grounding the Translation of
+Instruction Data in a Term Bank: 1.5 Million Icelandic Conversations*. It does not contain the translation system; see "How the translations were made" below.
 
-- **Dataset:** <https://huggingface.co/datasets/hafsteinn/dolci-instruct-is-muse>
+- **Dataset:** <https://huggingface.co/datasets/hafsteinn/dolci-instruct-is> (the translated conversations)
 - **Paper:** <https://arxiv.org/abs/2612.09840> (arXiv:2612.09840; how to cite it is at the end)
 
-## Quick start
+## The paper's numbers cannot be recomputed from public data
+
+The numbers were computed from a larger package, `hafsteinn/dolci-instruct-is-muse`, which held the
+term-bank entries shown to the model for each conversation, the per-term records and the LLM judges'
+inputs and annotations. The entries of Íðorðabankinn belong to the terminology committees that
+compiled them and are not ours to redistribute, so that package was withdrawn in December 2026. If
+you downloaded it, please do not redistribute it.
+
+The public dataset holds the translated conversations of both arms (`id`, `domain`, `source`,
+`messages`) and nothing from the term bank's entries. Its file format is different, and the scripts
+here do not read it. `reproduce/download.py` needs access to the withdrawn package and fails without
+it. The rest of this README describes the analysis as it was run on that package; "the dataset"
+below means the package. Only `reproduce/code_numbers.py` runs without it.
+
+## Running the analysis (needs the withdrawn package)
 
 Python 3.10 or later. The analysis uses only the standard library; `huggingface_hub` downloads the data.
-The dataset is public, so no Hugging Face login is needed.
 
 ```bash
 pip install -r requirements.txt
@@ -26,7 +38,7 @@ download, and no process uses more than 200 MB of memory.
 
 | step | reads (from `data/`) | paper | time |
 |---|---|---|---|
-| `reproduce/download.py` | the dataset on Hugging Face | | about 110 MB |
+| `reproduce/download.py` | the withdrawn package on Hugging Face | | about 110 MB |
 | `reproduce/run_numbers.py` | `inputs/manifest.json`, `stats.json`, `checks/`, `logs/jobs.txt` | Tables 1 and 5; Sections 5, 6 and 7.2; Appendix B | seconds |
 | `reproduce/pilot_numbers.py` | `pilot/`; reruns `pilot/analyze.py` and `pilot/analyze_ratings.py` | Section 4.5 | seconds |
 | `reproduce/judge_numbers.py` | `judge/`; reruns `judge/analyze.py`, `judge/compare_runs.py`, `judge/analyze_mqm.py` | abstract, Section 1, Section 8, Tables 3 and 6, Appendix C | about 30 s |
@@ -35,7 +47,7 @@ download, and no process uses more than 200 MB of memory.
 | `reproduce/check.py` | `outputs/*.json`, `reproduce/expected.json` | all of the above | seconds |
 
 The pilot and judge steps also check that the analysis scripts, run again, write exactly the
-summaries that are published in the dataset.
+summaries that are stored in the package.
 
 `reproduce/expected.json` holds the paper's printed numbers. Entries whose key starts with `doc.`
 are numbers the paper takes from the run's logs and notes rather than from a script (for example the
@@ -99,8 +111,7 @@ dataset as `code/dolci_code.tgz`, and the paper describes the method.
 - **Cost.** 1,235.8 node-hours in all.
 - **The prompt** is `harness/prompts.py`, printed verbatim in Appendix A of the paper.
 
-The term bank's data is not ours to redistribute and is not in this repository. The entries shown
-to the model for each conversation are stored with its translation in the dataset.
+The term bank's data is not ours to redistribute. It is not in this repository or in the public dataset.
 
 ## The LLM judges
 
@@ -114,8 +125,9 @@ answers are not deterministic. `judge/README.md` describes the design and every 
 
 The code is under the MIT licence (`LICENSE`). Dolci-Instruct-SFT is released under ODC-BY 1.0.
 The translations were made with Muse Spark Open, whose licence requires models trained on them to
-display "Built with Muse Spark Open". Íðorðabankinn belongs to the Árni Magnússon Institute for
-Icelandic Studies.
+display "Built with Muse Spark Open". Íðorðabankinn is maintained by the Árni
+Magnússon Institute for Icelandic Studies, and its entries belong to the terminology committees that
+compiled them.
 
 ## Funding
 

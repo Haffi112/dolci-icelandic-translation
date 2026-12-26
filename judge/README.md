@@ -1,7 +1,7 @@
 # LLM judge for the glossary and plain arms (5 Dec 2026)
 
 **Do not rerun these to check the paper.** The judges ran on OpenRouter's batch API for about 62 US dollars,
-and every call they made is in the dataset under `judge/runs/`; `reproduce/judge_numbers.py` recomputes the
+and every call they made is in the analysis package (withdrawn, see the main README) under `judge/runs/`; `reproduce/judge_numbers.py` recomputes the
 paper's numbers from those calls. This folder documents how they were made.
 
 A pilot that has Claude models compare two Icelandic translations of the same Dolci

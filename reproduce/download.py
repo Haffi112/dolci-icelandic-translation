@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Download what the reproduction needs from the Hugging Face dataset into data/.
+"""Download the analysis package from Hugging Face into data/.
+
+The package was withdrawn in December 2026 because it holds term-bank entries that are not ours to
+redistribute, so this fails without access to it (see README.md).
 
     python3 reproduce/download.py                      # the small files (about 110 MB)
     python3 reproduce/download.py --with-package       # also both arms in full (auto/ and plain/, about 6.4 GB)
@@ -9,7 +12,7 @@ Small files: stats.json, SHA256SUMS, checks/, logs/, docs/, inputs/, paper_stats
 The package: auto/part-*.jsonl.gz (the main run, 128 parts) and plain/part-*.jsonl.gz (the plain arm,
 20 parts), not the superseded/ folders.
 
-The dataset is public, so no login is needed. --revision pins a tag or commit of the dataset.
+--revision pins a tag or commit of the dataset.
 """
 import argparse
 from pathlib import Path
